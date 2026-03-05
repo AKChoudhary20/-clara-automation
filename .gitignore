@@ -1,0 +1,79 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+.pytest_cache/
+.coverage
+htmlcov/
+*.log
+
+# Environment variables
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# n8n data
+n8n_data/
+
+# Output files (optional - comment out if you want to commit examples)
+outputs/accounts/*/
+outputs/batch_processing_report.*
+
+# Sensitive data
+inputs/demo_calls/*.txt
+inputs/onboarding_calls/*.txt
+# Keep example files
+!inputs/demo_calls/abc_fire_safety_demo.txt
+!inputs/demo_calls/reliable_electric_demo.txt
+!inputs/onboarding_calls/abc_fire_safety_onboarding.txt
+!inputs/onboarding_calls/reliable_electric_onboarding.txt
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+
+# OS
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Logs
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Node modules (if using any JS tools)
+node_modules/
+
+# Docker
+.docker/

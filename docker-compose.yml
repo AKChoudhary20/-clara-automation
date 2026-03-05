@@ -1,0 +1,64 @@
+version: '3.8'
+
+services:
+  n8n:
+    image: n8nio/n8n:latest
+    container_name: clara-n8n
+    restart: unless-stopped
+    ports:
+      - "5678:5678"
+    environment:
+      - N8N_BASIC_AUTH_ACTIVE=${N8N_BASIC_AUTH_ACTIVE:-true}
+      - N8N_BASIC_AUTH_USER=${N8N_BASIC_AUTH_USER:-admin}
+      - N8N_BASIC_AUTH_PASSWORD=${N8N_BASIC_AUTH_PASSWORD:-change_this_password}
+      - N8N_PORT=${N8N_PORT:-5678}
+      - N8N_PROTOCOL=http
+      - NODE_ENV=production
+      - WEBHOOK_URL=http://localhost:5678/
+      - GENERIC_TIMEZONE=America/New_York
+    volumes:
+      # Persist n8n data
+      - n8n_data:/home/node/.n8n
+      # Mount project directories for easy access
+      - ./inputs:/data/inputs:ro
+      - ./outputs:/data/outputs
+      - ./scripts:/data/scripts:ro
+      - ./workflows:/data/workflows:ro
+    networks:
+      - clara-network
+
+volumes:
+  n8n_data:
+    driver: local
+
+networks:
+  clara-network:
+    driver: bridge
+
+# Usage Instructions:
+# 
+# 1. Start n8n:
+#    docker-compose up -d
+# 
+# 2. Access n8n UI:
+#    http://localhost:5678
+#    Default credentials (change in .env):
+#    Username: admin
+#    Password: change_this_password
+# 
+# 3. Import workflow:
+#    - Go to Workflows menu
+#    - Click "Import from File"
+#    - Select workflows/n8n-workflow.json
+# 
+# 4. Stop n8n:
+#    docker-compose down
+# 
+# 5. View logs:
+#    docker-compose logs -f n8n
+# 
+# 6. Reset n8n (delete all data):
+#    docker-compose down -v
+#
+# Note: n8n data persists in the 'n8n_data' volume
+# Your workflows, credentials, and executions are preserved between restarts

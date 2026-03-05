@@ -1,0 +1,53 @@
+ONBOARDING CALL TRANSCRIPT
+Company: ABC Fire & Safety Solutions
+Date: March 4, 2026
+
+[Clara Onboarding Specialist]: Hi John, thanks for joining the onboarding call. Now that you've decided to move forward with Clara, we need to nail down some of the specifics to get your agent configured correctly. I have the notes from your demo call, so this should be pretty quick.
+
+[Client - John Martinez]: Sounds good. Let's do it.
+
+[Onboarding Specialist]: First, let's confirm your business hours. You mentioned 8 to 5, Monday through Friday. Is that correct?
+
+[Client]: Yes, that's right. 8 AM to 5 PM, Monday through Friday. We're closed on weekends.
+
+[Onboarding Specialist]: And what time zone are you in?
+
+[Client]: We're in Phoenix, so Mountain Time. But Arizona doesn't do daylight saving, so I think that's... what is it... Mountain Standard Time year-round?
+
+[Onboarding Specialist]: Got it, so America/Phoenix timezone. Perfect. Now, for emergency calls—you mentioned sprinkler leaks, fire alarms going off, and no water flow. Are there any other situations we should treat as emergencies?
+
+[Client]: Um, yeah. If someone calls about a backflow preventer failure or if there's a problem with a commercial kitchen suppression system, those should also be treated as emergencies. Especially the kitchen systems—those are usually in restaurants and they can't operate without them.
+
+[Onboarding Specialist]: Understood. So to summarize, emergencies are: sprinkler leaks, fire alarms actively going off, no water flow, backflow preventer failures, and kitchen suppression system issues. Correct?
+
+[Client]: Yes, that's right.
+
+[Onboarding Specialist]: Great. Now for routing those emergency calls. You mentioned an on-call technician. What's the best number for Clara to transfer those calls to?
+
+[Client]: The on-call phone is 480-555-0187. That's a dedicated phone that gets passed to whoever is on call that week.
+
+[Onboarding Specialist]: Perfect. And if that call doesn't connect—say it rings for 60 seconds with no answer—what should Clara do?
+
+[Client]: Hmm, good question. If the on-call doesn't answer, she should take down all the details and let the caller know we'll call them back within 10 minutes. Then she should... can she send us a text or something?
+
+[Onboarding Specialist]: We can set up notifications, yes. So if the transfer fails, Clara will collect the caller's name, phone number, address, and description of the emergency, then assure them you'll call back within 10 minutes. I'll make sure you get notified immediately via text and email.
+
+[Client]: That works.
+
+[Onboarding Specialist]: Excellent. One more thing about ServiceTrade—you said don't auto-create sprinkler jobs. Is that still accurate?
+
+[Client]: Yeah, definitely. Never create sprinkler service jobs automatically. We handle those manually. But honestly, for now, let's not have Clara create any jobs in ServiceTrade. We'll revisit that later once we see how things go.
+
+[Onboarding Specialist]: Understood. We'll leave ServiceTrade integration off for now. You can always enable it later.
+
+[Client]: Sounds good.
+
+[Onboarding Specialist]: Last question—do you have a physical office address you'd like Clara to mention if someone asks?
+
+[Client]: Yeah, we're at 2450 East Camelback Road, Phoenix, Arizona, 85016.
+
+[Onboarding Specialist]: Perfect. I think that covers everything. We'll get your Clara agent configured and I'll send you a test link so you can call and try it out before we go live.
+
+[Client]: Great, thanks!
+
+[End of onboarding call]

@@ -1,0 +1,72 @@
+name: Clara Automation CI
+
+on:
+  push:
+    branches: [ main, develop ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    
+    steps:
+    - uses: actions/checkout@v3
+    
+    - name: Set up Python
+      uses: actions/setup-python@v4
+      with:
+        python-version: '3.9'
+    
+    - name: Install dependencies
+      run: |
+        python -m pip install --upgrade pip
+        pip install -r requirements.txt
+    
+    - name: Run tests
+      run: |
+        python -m pytest tests/ -v
+      continue-on-error: true
+    
+    - name: Test utility functions
+      run: |
+        python tests/test_extraction.py
+      continue-on-error: true
+    
+    - name: Validate schemas
+      run: |
+        python -c "import json; json.load(open('templates/account_memo_schema.json')); print('✓ Account memo schema valid')"
+        python -c "import json; json.load(open('templates/agent_spec_schema.json')); print('✓ Agent spec schema valid')"
+    
+    - name: Check code quality
+      run: |
+        pip install black flake8
+        black --check scripts/ templates/ tests/ || echo "Code formatting needs attention"
+        flake8 scripts/ templates/ tests/ --max-line-length=100 || echo "Linting issues found"
+      continue-on-error: true
+
+  process-demo:
+    runs-on: ubuntu-latest
+    if: github.event_name == 'push'
+    needs: test
+    
+    steps:
+    - uses: actions/checkout@v3
+    
+    - name: Set up Python
+      uses: actions/setup-python@v4
+      with:
+        python-version: '3.9'
+    
+    - name: Install dependencies
+      run: |
+        python -m pip install --upgrade pip
+        pip install -r requirements.txt
+    
+    - name: Process example transcripts
+      env:
+        GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+        LLM_PROVIDER: groq
+      run: |
+        python scripts/batch_process.py --demo-only || echo "Batch processing skipped (no API key)"
+      continue-on-error: true

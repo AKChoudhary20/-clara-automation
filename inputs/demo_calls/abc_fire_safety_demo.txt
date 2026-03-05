@@ -1,0 +1,37 @@
+DEMO CALL TRANSCRIPT
+Company: ABC Fire & Safety Solutions
+Date: March 1, 2026
+
+[Clara AI Representative]: Thanks for scheduling this demo call today. I'm excited to show you how Clara can help streamline your call handling. But before we jump into the demo, let me learn a bit about your business and what challenges you're facing. Can you tell me about ABC Fire & Safety?
+
+[Client - John Martinez, Owner]: Sure! We're ABC Fire & Safety Solutions. We've been in business for about 15 years now. We primarily handle fire sprinkler systems—installations, repairs, inspections. We also do fire alarm work and some fire extinguisher service.
+
+[Clara Rep]: Great. And what's your biggest pain point right now with incoming calls?
+
+[Client]: Honestly, it's after hours. We get so many calls at night and on weekends. A lot of them are emergencies—like sprinkler heads leaking, buildings flooding, fire alarms going off. We've tried an answering service before, but they just take messages. They don't understand what's urgent and what's not.
+
+[Clara Rep]: That makes sense. So when you say emergency, what specifically constitutes an emergency for your business?
+
+[Client]: Good question. For us, it's pretty much anything related to sprinklers that's actively leaking or causing property damage. If a fire alarm is going off and won't stop, that's an emergency. If someone has no water flow from their sprinkler system, that's urgent too. But if they're calling to schedule an inspection or get a quote, that can wait until the morning.
+
+[Clara Rep]: Got it. And right now, how do you handle those emergency calls after hours?
+
+[Client]: We have an on-call technician who rotates weekly. They're supposed to get the calls forwarded to them, but half the time the answering service doesn't forward them right, or they don't get enough info, so the tech has to call the customer back just to figure out what's going on. It's a mess.
+
+[Clara Rep]: I can see how that would be frustrating. So ideally, Clara would answer the call, determine if it's an emergency, collect the key details, and then connect them directly to your on-call tech?
+
+[Client]: Exactly. If it's an emergency, I want the caller connected to our on-call person right away. If it's not an emergency, Clara can just take a message and we'll call them back during business hours.
+
+[Clara Rep]: Perfect. And what are your normal business hours?
+
+[Client]: We're open Monday through Friday. I think we open at 8 and close at 5. Let me double-check... yeah, 8 to 5, Monday through Friday.
+
+[Clara Rep]: And what about ServiceTrade or any other systems? Do you use anything like that?
+
+[Client]: Oh yeah, we use ServiceTrade for our job tracking. That's important actually—we don't want Clara creating jobs in ServiceTrade for sprinkler work. Our team enters those manually because there's a lot of nuance. But for other stuff, like extinguisher service, it's fine to auto-create if that's possible down the line.
+
+[Clara Rep]: Got it, that's really helpful context. Okay, let me show you a quick demo of how Clara would handle a call for you...
+
+[Demo continues...]
+
+[End of relevant transcript]

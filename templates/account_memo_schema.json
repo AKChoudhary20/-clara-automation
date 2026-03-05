@@ -1,0 +1,267 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Clara Account Memo Schema",
+  "description": "Structured account information extracted from demo/onboarding calls",
+  "type": "object",
+  "required": ["account_id", "company_name"],
+  "properties": {
+    "account_id": {
+      "type": "string",
+      "description": "Unique identifier for the account (sanitized company name)",
+      "pattern": "^[a-z0-9_]+$"
+    },
+    "company_name": {
+      "type": "string",
+      "description": "Official company name",
+      "minLength": 1
+    },
+    "business_hours": {
+      "type": ["object", "null"],
+      "description": "Business operating hours",
+      "properties": {
+        "timezone": {
+          "type": "string",
+          "description": "IANA timezone identifier (e.g., America/New_York)",
+          "examples": ["America/New_York", "America/Chicago", "America/Los_Angeles"]
+        },
+        "schedule": {
+          "type": "object",
+          "description": "Weekly schedule",
+          "properties": {
+            "monday": {"$ref": "#/definitions/daySchedule"},
+            "tuesday": {"$ref": "#/definitions/daySchedule"},
+            "wednesday": {"$ref": "#/definitions/daySchedule"},
+            "thursday": {"$ref": "#/definitions/daySchedule"},
+            "friday": {"$ref": "#/definitions/daySchedule"},
+            "saturday": {"$ref": "#/definitions/daySchedule"},
+            "sunday": {"$ref": "#/definitions/daySchedule"}
+          }
+        }
+      },
+      "required": ["timezone", "schedule"]
+    },
+    "office_address": {
+      "type": ["string", "null"],
+      "description": "Physical office address"
+    },
+    "services_supported": {
+      "type": "array",
+      "description": "List of services offered",
+      "items": {
+        "type": "string",
+        "enum": [
+          "fire_sprinkler",
+          "fire_alarm",
+          "fire_extinguisher",
+          "fire_inspection",
+          "fire_suppression",
+          "emergency_lighting",
+          "exit_signs",
+          "backflow_prevention",
+          "hood_suppression",
+          "special_hazards",
+          "electrical_service",
+          "hvac_service",
+          "facility_maintenance",
+          "other"
+        ]
+      },
+      "minItems": 0
+    },
+    "emergency_definition": {
+      "type": "array",
+      "description": "List of situations that constitute an emergency",
+      "items": {
+        "type": "string"
+      },
+      "examples": [
+        ["sprinkler_leak", "fire_alarm_triggered", "no_water_flow"]
+      ]
+    },
+    "emergency_routing_rules": {
+      "type": ["object", "null"],
+      "description": "How to handle emergency calls",
+      "properties": {
+        "description": {
+          "type": "string",
+          "description": "Textual description of emergency routing"
+        },
+        "primary_contact": {
+          "type": ["string", "null"],
+          "description": "Primary emergency contact (phone number or 'dispatch')",
+          "pattern": "^(\\+?[0-9\\-\\(\\)\\s]+|dispatch|null)$"
+        },
+        "fallback_contact": {
+          "type": ["string", "null"],
+          "description": "Fallback emergency contact"
+        },
+        "timeout_seconds": {
+          "type": ["integer", "null"],
+          "description": "Seconds to wait before fallback",
+          "minimum": 10,
+          "maximum": 300
+        }
+      }
+    },
+    "non_emergency_routing_rules": {
+      "type": ["object", "null"],
+      "description": "How to handle non-emergency calls",
+      "properties": {
+        "description": {
+          "type": "string",
+          "description": "Textual description of non-emergency routing"
+        }
+      }
+    },
+    "call_transfer_rules": {
+      "type": ["object", "null"],
+      "description": "General call transfer configuration",
+      "properties": {
+        "description": {
+          "type": "string",
+          "description": "When and how to transfer calls"
+        },
+        "timeout_seconds": {
+          "type": ["integer", "null"],
+          "minimum": 10,
+          "maximum": 300
+        },
+        "retry_attempts": {
+          "type": ["integer", "null"],
+          "minimum": 0,
+          "maximum": 5
+        }
+      }
+    },
+    "integration_constraints": {
+      "type": "array",
+      "description": "System integration rules and constraints",
+      "items": {
+        "type": "string"
+      },
+      "examples": [
+        ["Never create sprinkler jobs in ServiceTrade", "All inspections must sync to calendar"]
+      ]
+    },
+    "after_hours_flow_summary": {
+      "type": "string",
+      "description": "Summary of after-hours call handling"
+    },
+    "office_hours_flow_summary": {
+      "type": "string",
+      "description": "Summary of business hours call handling"
+    },
+    "questions_or_unknowns": {
+      "type": "array",
+      "description": "List of unclear or missing information",
+      "items": {
+        "type": "string"
+      }
+    },
+    "notes": {
+      "type": "string",
+      "description": "Additional context or special instructions"
+    },
+    "_metadata": {
+      "type": "object",
+      "description": "Extraction metadata (system use)",
+      "properties": {
+        "extracted_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "stage": {
+          "type": "string",
+          "enum": ["demo", "onboarding"]
+        },
+        "version": {
+          "type": "string",
+          "enum": ["v1", "v2"]
+        },
+        "transcript_length": {
+          "type": "integer"
+        },
+        "extraction_method": {
+          "type": "string",
+          "enum": ["llm", "manual", "form"]
+        }
+      }
+    }
+  },
+  "definitions": {
+    "daySchedule": {
+      "type": ["object", "null"],
+      "description": "Operating hours for a single day",
+      "properties": {
+        "open": {
+          "type": "string",
+          "pattern": "^([0-1]?[0-9]|2[0-3]):[0-5][0-9]$",
+          "description": "Opening time in HH:MM format (24-hour)"
+        },
+        "close": {
+          "type": "string",
+          "pattern": "^([0-1]?[0-9]|2[0-3]):[0-5][0-9]$",
+          "description": "Closing time in HH:MM format (24-hour)"
+        },
+        "notes": {
+          "type": "string",
+          "description": "Optional notes about this day's schedule"
+        }
+      },
+      "required": ["open", "close"]
+    }
+  },
+  "examples": [
+    {
+      "account_id": "acme_fire_protection",
+      "company_name": "ACME Fire Protection, Inc.",
+      "business_hours": {
+        "timezone": "America/New_York",
+        "schedule": {
+          "monday": {"open": "08:00", "close": "17:00"},
+          "tuesday": {"open": "08:00", "close": "17:00"},
+          "wednesday": {"open": "08:00", "close": "17:00"},
+          "thursday": {"open": "08:00", "close": "17:00"},
+          "friday": {"open": "08:00", "close": "17:00"}
+        }
+      },
+      "office_address": "123 Main St, New York, NY 10001",
+      "services_supported": ["fire_sprinkler", "fire_alarm", "fire_inspection"],
+      "emergency_definition": [
+        "sprinkler_leak",
+        "fire_alarm_triggered",
+        "no_water_flow",
+        "system_malfunction"
+      ],
+      "emergency_routing_rules": {
+        "description": "Transfer immediately to on-call dispatch",
+        "primary_contact": "+1-555-0100",
+        "fallback_contact": "+1-555-0101",
+        "timeout_seconds": 60
+      },
+      "non_emergency_routing_rules": {
+        "description": "Take message for next business day callback"
+      },
+      "call_transfer_rules": {
+        "description": "Transfer during business hours, take message after hours",
+        "timeout_seconds": 60,
+        "retry_attempts": 2
+      },
+      "integration_constraints": [
+        "Never create sprinkler service orders in ServiceTrade automatically",
+        "All alarm calls must create tickets"
+      ],
+      "after_hours_flow_summary": "Emergency calls transfer to dispatch, non-emergency calls result in next-day callback",
+      "office_hours_flow_summary": "All calls transfer to front desk unless unavailable",
+      "questions_or_unknowns": [],
+      "notes": "VIP customer - priority response required",
+      "_metadata": {
+        "extracted_at": "2026-03-05T10:30:00Z",
+        "stage": "onboarding",
+        "version": "v2",
+        "transcript_length": 5420,
+        "extraction_method": "llm"
+      }
+    }
+  ]
+}

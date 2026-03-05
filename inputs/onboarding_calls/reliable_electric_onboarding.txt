@@ -1,0 +1,49 @@
+ONBOARDING CALL TRANSCRIPT
+Company: Reliable Electric Services  
+Date: March 3, 2026
+
+[Onboarding Specialist]: Hi Sarah, let's get Reliable Electric set up. I have your demo notes here. Let's start with business hours. You said 7 AM to 6 PM, Monday through Friday, correct?
+
+[Client - Sarah Chen]: Yes, that's correct.
+
+[Onboarding Specialist]: And your time zone?
+
+[Client]: We're in Atlanta, so Eastern Time.
+
+[Onboarding Specialist]: Perfect. America/New_York. Now, for emergencies, you mentioned power outages, exposed wiring, sparking equipment, and general safety hazards. Anything else we should flag as urgent?
+
+[Client]: If someone mentions a tripped main breaker that won't reset, or if they're calling from a hospital or critical facility, those should be treated as high priority too.
+
+[Onboarding Specialist]: Got it. So emergencies include: power outages, exposed wiring, sparking or smoking equipment, electrical safety hazards, tripped main breakers that won't reset, and any calls from hospitals or critical facilities.
+
+[Client]: Yes.
+
+[Onboarding Specialist]: And you want those transferred to your dispatch coordinator, Mike. What's the best number to reach him?
+
+[Client]: His direct line is 404-555-0923.
+
+[Onboarding Specialist]: And if Mike doesn't answer within, say, 45 seconds?
+
+[Client]: If Mike doesn't pick up, try our owner, Tom, at 404-555-0900. If neither answers, just take a detailed message and text both of them. We'll get back ASAP.
+
+[Onboarding Specialist]: Understood. So primary transfer to Mike at 404-555-0923, fallback to Tom at 404-555-0900, timeout at 45 seconds. If both fail, take a message and notify via text.
+
+[Client]: Yep.
+
+[Onboarding Specialist]: Great. For non-emergency calls during business hours, you said take a message. Should Clara try to transfer those anywhere, or just collect info?
+
+[Client]: Just take the message for now. We'll call them back.
+
+[Onboarding Specialist]: Sounds good. What about after hours? Emergency calls follow the same transfer process, but what should Clara say about non-emergency calls after 6 PM or on weekends?
+
+[Client]: She should let them know we'll call them back the next business day. If it's Friday after hours, we'll call them Monday morning.
+
+[Onboarding Specialist]: Perfect. Last thing—do you have an office address?
+
+[Client]: Our main office is 5800 Peachtree Industrial Blvd, Suite 200, Atlanta, Georgia, 30341.
+
+[Onboarding Specialist]: Excellent. I think we're all set. We'll configure your agent and get you a test number within 24 hours.
+
+[Client]: Thanks!
+
+[End of call]

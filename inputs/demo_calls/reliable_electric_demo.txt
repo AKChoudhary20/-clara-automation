@@ -1,0 +1,33 @@
+DEMO CALL TRANSCRIPT  
+Company: Reliable Electric Services
+Date: February 28, 2026
+
+[Clara Rep]: Thanks for taking the time to explore Clara today. Tell me about Reliable Electric.
+
+[Client - Sarah Chen, Operations Manager]: We're a commercial electrical contractor. We do service work, repairs, installations—mainly for commercial buildings, some industrial clients. We have about 12 technicians in the field.
+
+[Clara Rep]: And what's driving you to look at an AI receptionist?
+
+[Client]: Our receptionist quit last month and we haven't replaced her yet. Right now, calls go to whoever's in the office, which is usually me or one of the project managers. But we're in the field a lot, so we miss calls. We need something to handle the basics—take messages, figure out if something is urgent, maybe schedule appointments.
+
+[Clara Rep]: Makes sense. When you say urgent, what does that mean for your business?
+
+[Client]: Electrical emergencies are things like power outages, exposed wiring, sparking equipment, anything that's a safety hazard. If someone calls and says "our building has no power" or "there's smoke coming from a panel," that needs immediate attention. We have an emergency line that our biggest clients know about, but regular callers just hit our main number.
+
+[Clara Rep]: Got it. So Clara would need to identify those emergency situations and route them differently than a routine service request.
+
+[Client]: Exactly. For emergencies, we want them transferred to our dispatch coordinator, Mike. He triages everything and gets the right tech out there. For non-emergencies, Clara can just take a message with their info and what they need, and we'll call them back same day if it's during work hours.
+
+[Clara Rep]: Sounds straightforward. What are your business hours?
+
+[Client]: We're 7 AM to 6 PM, Monday through Friday. We do emergency calls 24/7, but after hours and weekends, it's emergency-only. No routine calls.
+
+[Clara Rep]: Understood. And do you use any software we should know about? CRM, scheduling, anything like that?
+
+[Client]: We use ServiceTitan for everything—scheduling, invoicing, customer database. I don't know if Clara can integrate with that, but it would be nice.
+
+[Clara Rep]: We can explore that. For now, let's see how Clara would handle a call for you...
+
+[Demo continues...]
+
+[End of transcript]

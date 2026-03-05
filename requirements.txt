@@ -1,0 +1,52 @@
+# Clara Automation - Python Dependencies
+# All packages available on free tier / open source
+
+# Core dependencies
+python-dotenv==1.0.0
+requests==2.31.0
+pydantic==2.5.0
+pyyaml==6.0.1
+
+# LLM API clients (all free tier compatible)
+groq==0.4.2
+openai==1.6.1  # Used for compatible APIs like Groq
+huggingface-hub==0.20.2
+
+# JSON and data handling
+jsonschema==4.20.0
+python-json-logger==2.0.7
+deepdiff==6.7.1  # For generating changelogs
+
+# CLI and utilities
+click==8.1.7
+rich==13.7.0  # Beautiful terminal output
+tqdm==4.66.1  # Progress bars
+
+# Date and time handling
+python-dateutil==2.8.2
+pytz==2023.3
+
+# Testing
+pytest==7.4.3
+pytest-cov==4.1.0
+pytest-mock==3.12.0
+
+# Code quality
+black==23.12.1
+flake8==7.0.0
+mypy==1.8.0
+
+# Optional: Local transcription (if needed)
+# Uncomment if you want to transcribe audio files locally
+# openai-whisper==20231117
+# ffmpeg-python==0.2.0
+
+# Optional: Web interface/dashboard
+# Uncomment if building a simple web UI
+# flask==3.0.0
+# flask-cors==4.0.0
+
+# Optional: Database (if using Supabase)
+# Uncomment if using database instead of JSON files
+# supabase==2.3.0
+# psycopg2-binary==2.9.9
